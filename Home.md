@@ -12,11 +12,7 @@ Exponential Q10 temperature factor is present in all channels except:
 Experimentaltemp is set **@Roomtemperature** or taken from literature
 Roomtemperature = **20degC**
 #
-#
-#
-#
-#
-#
+
 Parameter space analysis needed for (read: run without):
 - [ ] BK
 - [ ] CaCC
